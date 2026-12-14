@@ -1,0 +1,29 @@
+NIGHT LASH - Steps To Compile
+=============================
+
+Requirements For Compiling (Only need to be run once):
+
+	1) Install GNU G++ Compiler:
+	sudo apt-get install g++
+
+	2) Install SFML 2.6:
+	sudo apt-get install libsfml-dev
+
+	Written for the SFML 2.x API (tested with SFML 2.6.1 on Ubuntu 24.04).
+
+Compilation Commands (In Order):
+
+	1) g++ -c vice_project_doom.cpp
+	2) g++ vice_project_doom.o -o vice-project-doom -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+
+	vice_project_doom.cpp #includes the module headers in src/, so these two
+	commands build the whole game - nothing else needs to be listed.
+
+Running The Game:
+
+	3) ./vice-project-doom
+
+Note: Run the game from this folder (the one containing Data/ and src/).
+
+Windows (MSYS2 UCRT64 with mingw-w64-ucrt-x86_64-sfml installed): double-click
+build_and_run_windows.bat

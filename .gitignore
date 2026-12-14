@@ -1,0 +1,16 @@
+# build output
+*.o
+*.exe
+/vice-project-doom
+
+# per-player data, created by the game at runtime
+Data/save.txt
+Data/brain.txt
+
+# development-only folders (asset generators, tests, design notes) kept out of the repo
+/docs/
+/tests/
+/tools/
+
+# reachability maps used only by the tests
+Data/Levels/*.reach
